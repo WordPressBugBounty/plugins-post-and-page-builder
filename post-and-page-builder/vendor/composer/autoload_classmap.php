@@ -6,5 +6,13 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'Boldgrid\\Library\\Util\\Load' => $vendorDir . '/boldgrid/library/src/Util/Load.php',
+    'Boldgrid\\Library\\Util\\Option' => $vendorDir . '/boldgrid/library/src/Util/Option.php',
+    'Boldgrid\\Library\\Util\\Plugin' => $vendorDir . '/boldgrid/library/src/Util/Plugin.php',
+    'Boldgrid\\Library\\Util\\Registration' => $vendorDir . '/boldgrid/library/src/Util/Registration.php',
+    'Boldgrid\\Library\\Util\\Registration\\Plugin' => $vendorDir . '/boldgrid/library/src/Util/Registration/Plugin.php',
+    'Boldgrid\\Library\\Util\\Registration\\RegistrationInterface' => $vendorDir . '/boldgrid/library/src/Util/Registration/RegistrationInterface.php',
+    'Boldgrid\\Library\\Util\\Registration\\Theme' => $vendorDir . '/boldgrid/library/src/Util/Registration/Theme.php',
+    'Boldgrid\\Library\\Util\\Version' => $vendorDir . '/boldgrid/library/src/Util/Version.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
 );

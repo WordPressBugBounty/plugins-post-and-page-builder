@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit7ebb00210526ba7e4bd77f2f3909fe67
+class ComposerStaticInit72af873f7073adcd195d4843bb8ea9c4
 {
     public static $prefixLengthsPsr4 = array (
         'B' =>
@@ -21,15 +21,23 @@ class ComposerStaticInit7ebb00210526ba7e4bd77f2f3909fe67
     );
 
     public static $classMap = array (
+        'Boldgrid\\Library\\Util\\Load' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Load.php',
+        'Boldgrid\\Library\\Util\\Option' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Option.php',
+        'Boldgrid\\Library\\Util\\Plugin' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Plugin.php',
+        'Boldgrid\\Library\\Util\\Registration' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Registration.php',
+        'Boldgrid\\Library\\Util\\Registration\\Plugin' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Registration/Plugin.php',
+        'Boldgrid\\Library\\Util\\Registration\\RegistrationInterface' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Registration/RegistrationInterface.php',
+        'Boldgrid\\Library\\Util\\Registration\\Theme' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Registration/Theme.php',
+        'Boldgrid\\Library\\Util\\Version' => __DIR__ . '/..' . '/boldgrid/library/src/Util/Version.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit7ebb00210526ba7e4bd77f2f3909fe67::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit7ebb00210526ba7e4bd77f2f3909fe67::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit7ebb00210526ba7e4bd77f2f3909fe67::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit72af873f7073adcd195d4843bb8ea9c4::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit72af873f7073adcd195d4843bb8ea9c4::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit72af873f7073adcd195d4843bb8ea9c4::$classMap;
 
         }, null, ClassLoader::class);
     }
