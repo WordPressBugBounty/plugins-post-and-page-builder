@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'boldgrid/post-and-page-builder',
-        'pretty_version' => '1.27.17',
-        'version' => '1.27.17.0',
-        'reference' => 'e2416ec441054ca46cc9d4183f62e30ec06ecc31',
+        'pretty_version' => '1.27.18',
+        'version' => '1.27.18.0',
+        'reference' => '8f3a0cd2943d8eff6e0bbb84b99d089ed319a97a',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'boldgrid/post-and-page-builder' => array(
-            'pretty_version' => '1.27.17',
-            'version' => '1.27.17.0',
-            'reference' => 'e2416ec441054ca46cc9d4183f62e30ec06ecc31',
+            'pretty_version' => '1.27.18',
+            'version' => '1.27.18.0',
+            'reference' => '8f3a0cd2943d8eff6e0bbb84b99d089ed319a97a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
